@@ -30,7 +30,8 @@ app.use(sanitizeIds);
 app.use('/api',            authRouter);       
 app.get('/authors', (req, res) => {
   res.json([
-    { nombre: 'Amelyn', codigo: '0000001' },
+    { nombre: 'Amelyn', codigo: '339148' },
+    { nombre: 'Ethian', codigo: '352225' },
   ]);
 });                       // /api/login y /api/me (públicas)
 app.use('/api/personajes', authJwt, personajesRouter);              // protegida
